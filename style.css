@@ -1,0 +1,262 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section {
+    padding: 8px 0; /* XP emas, PX !!! */
+}
+
+.card-text {
+    text-align: center;
+    padding: 10px 0;
+}
+
+.card-0 {
+    padding: 15px 50px;
+    justify-content: center;
+    display: flex;
+    gap: 60px;
+    padding: 20px 0;
+    background: rgb(193, 219, 219);
+}
+
+.card-1{
+    text-align: center;
+}
+
+.card-1 p{
+    font-size: 16px;
+    color: rgb(91, 88, 88);
+    letter-spacing: 1px; 
+}
+
+.card-1:nth-child(1),
+.card-1:nth-child(3) {
+    transform: translateY(-60px);
+}
+
+ button{          
+    height: 30px;          
+    line-height: 36px;     
+    padding: 0 20px;       
+    border-radius: 5px;
+    border: none;
+    text-align: center;
+}
+
+
+/*  Planshet (max 768px) */
+@media (max-width: 768px) {
+
+    .card-0 {
+        flex-direction: column;   
+        gap: 30px;
+        padding: 40px 0;
+    }
+
+    .card-1:nth-child(1),
+    .card-1:nth-child(3) {
+        transform: translateY(0);  /* Ko‘tarilish O‘CHADI */
+    }
+
+    .card-1 {
+        width: 100%;
+    }
+}
+
+/*  Telefon (max 480px) */
+@media (max-width: 480px) {
+
+    .card-0 {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .card-1 {
+        width: 100%;
+    }
+
+    button {
+        width: 80%;  
+        height: 40px;
+    }
+}
+
+
+
+
+
+/*carusel silder */
+
+.testimonial{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 0;
+}
+
+/* TITLE + BUTTONS (yonma-yon) */
+.top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title h2{
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.title span{
+    color: #151515;
+}
+
+/* BUTTONS */
+.controls button{
+    border: none;
+    background: rgb(193, 219, 219);
+    padding: 0px 10px;
+    font-size: 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* SLIDER WRAPPER (2 ta card ko‘rinadi) */
+.slider-wrapper{
+    overflow: hidden;
+    margin-top: 30px;
+}
+
+.slider{
+    display: flex;
+    gap: 20px;
+    transition: 0.5s ease-in-out;
+}
+
+/* CARD STYLE */
+.card{
+    min-width: calc(50% - 10px); 
+    background: rgb(193, 219, 219);
+    padding:  15px 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card p{
+    font-size: 16px;
+    color: #4a4949;
+    margin-bottom: 20px;
+}
+
+/* USER */
+.user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+    position: relative;
+}
+
+/* USER IMAGE */
+.user img {
+    width: 90px;
+    height: 120px;
+    object-fit: contain;
+}
+
+/* NAME + JOB */
+.info {
+    display: flex;
+    flex-direction: column; /* pastma-past turadi */
+    gap: 3px;
+}
+
+.info span{
+    color: #726f6f;
+}
+
+/* RATING → RASM O'NG TOMONIGA KETADI */
+.rating {
+    margin-left: auto;        /* eng o‘ngga chiqaradi */
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/* MOBIL RESPONSIVE */
+@media (max-width: 768px){
+    .card{
+        min-width: 100%;
+    }
+}
+
+.lo{
+    height: 80px;
+}
+
+
+/*footer*/
+
+footer{
+    padding: 10px 98px;
+    background: rgb(193, 219, 219);
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 10px 0;
+}
+
+.footer-logo{
+ line-height: 40px;
+ gap: 50px;   
+}
+
+.footer-logo p{
+    color: #515050;
+}
+
+.footer-text1{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+     line-height: 40px;
+}
+
+.footer-text p{
+    color: #666464;
+}
+
+.five{
+    padding: 10px;
+    color: #5c5959;
+}
+
+@media (max-width: 768px) {
+  .footer{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  } 
+  
+  .footer-text1{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    text-align: left;
+  }
+
+  .five{
+    
+    width: 100%;
+    text-align: left;
+  }
+}
+
+
